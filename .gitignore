@@ -1,0 +1,9 @@
+# Never commit secrets or private journals
+.dev.vars
+.env*
+client_secret*.json
+moonsnap-*.json
+photo-journal-*.json
+.wrangler/
+node_modules/
+.DS_Store
